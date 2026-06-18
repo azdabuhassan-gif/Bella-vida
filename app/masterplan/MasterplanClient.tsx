@@ -16,24 +16,8 @@ export default function MasterplanClient() {
   const searchParams = useSearchParams()
   const view = searchParams.get('view') || 'map'
 
-  const [authenticated, setAuthenticated] = useState<boolean | null>(null)
   const [activeBlock, setActiveBlock] = useState<string | null>(null)
   const [drawerBlock, setDrawerBlock] = useState<string | null>(null)
-
-  useEffect(() => {
-    const raw = localStorage.getItem('bella_auth')
-    if (!raw) { setAuthenticated(false); return }
-    try {
-      const { timestamp } = JSON.parse(raw)
-      const expired = Date.now() - timestamp > 30 * 864e5
-      if (expired) { localStorage.removeItem('bella_auth'); setAuthenticated(false) }
-      else setAuthenticated(true)
-    } catch { setAuthenticated(false) }
-  }, [])
-
-  useEffect(() => {
-    if (authenticated === false) router.replace('/')
-  }, [authenticated, router])
 
   const handleBlockClick = (block: string) => {
     setActiveBlock(block)
@@ -48,14 +32,6 @@ export default function MasterplanClient() {
   const handleListUnitClick = (block: string) => {
     setActiveBlock(block)
     setDrawerBlock(block)
-  }
-
-  if (authenticated === null) {
-    return (
-      <div className="w-screen h-screen bg-[var(--bella-espresso)] flex items-center justify-center">
-        <div className="w-6 h-6 border border-[var(--bella-bronze)]/40 border-t-[var(--bella-bronze)] rounded-full animate-spin" />
-      </div>
-    )
   }
 
   const tRecord = t as unknown as Record<string, string>
