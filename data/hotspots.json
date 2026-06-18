@@ -1,0 +1,62 @@
+[
+  {
+    "block": "A",
+    "label": "Block A",
+    "units": ["TH.01","TH.02","TH.03","TH.04","TH.05","TH.06","TH.07","TH.08"],
+    "cx": 106, "cy": 9
+  },
+  {
+    "block": "B",
+    "label": "Block B",
+    "units": ["TH.09","TH.10","TH.11","TH.12","TH.13","TH.14","TH.15","TH.16"],
+    "cx": 69, "cy": 19
+  },
+  {
+    "block": "C",
+    "label": "Block C",
+    "units": ["TH.17","TH.18","TH.19","TH.20","TH.21","TH.22","TH.23","TH.24"],
+    "cx": 29, "cy": 40
+  },
+  {
+    "block": "D",
+    "label": "Block D",
+    "units": ["TH.25","TH.26","TH.27"],
+    "cx": 36, "cy": 61
+  },
+  {
+    "block": "E",
+    "label": "Block E",
+    "units": ["TH.28","TH.29","TH.30","TH.31"],
+    "cx": 59, "cy": 49
+  },
+  {
+    "block": "F",
+    "label": "Block F",
+    "units": ["TH.32","TH.33","TH.34","TH.35","TH.36"],
+    "cx": 77, "cy": 40
+  },
+  {
+    "block": "G",
+    "label": "Block G",
+    "units": ["TH.37","TH.38","TH.39","TH.40","TH.41"],
+    "cx": 95, "cy": 31
+  },
+  {
+    "block": "H",
+    "label": "Block H",
+    "units": ["TH.42","TH.43","TH.44","TH.45"],
+    "cx": 113, "cy": 26
+  },
+  {
+    "block": "J",
+    "label": "Block J",
+    "units": ["TH.46","TH.47"],
+    "cx": 139, "cy": 23
+  },
+  {
+    "block": "K",
+    "label": "Health Club",
+    "units": [],
+    "cx": 52, "cy": 69
+  }
+]

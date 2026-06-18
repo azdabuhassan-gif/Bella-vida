@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bella-parchment: #F5F0E8;
+  --bella-espresso: #2C2318;
+  --bella-bronze: #8B7355;
+  --bella-olive: #4A6741;
+  --bella-amber: #C4963A;
+  --bella-sand: #DDD5C4;
+  --bella-white: #FDFAF5;
+  --bella-sold: #8B3A3A;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bella-espresso);
+  color: var(--bella-parchment);
+  font-family: var(--font-inter), sans-serif;
+}
+
+@keyframes hotspot-pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.9; }
+}
+.hotspot-pulse { animation: hotspot-pulse 2s ease-in-out infinite; }
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+.shake { animation: shake 0.4s ease-in-out; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bella-bronze); border-radius: 2px; }
